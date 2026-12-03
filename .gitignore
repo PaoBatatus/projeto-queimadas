@@ -19,3 +19,6 @@ __pycache__/
 spark-warehouse/
 metastore_db/
 derby.log
+
+# Amostras locais dos benchmarks (recriadas pelo notebook 05)
+data/bench/

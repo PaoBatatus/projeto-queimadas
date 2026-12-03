@@ -1,0 +1,5 @@
+streamlit>=1.39
+pandas>=2.2
+plotly>=5.24
+psycopg[binary]>=3.2
+pymongo>=4.10
