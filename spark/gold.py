@@ -253,3 +253,21 @@ DESCRICOES = {
     "focos_por_100_mil": "Medida derivada (não aditiva): detecções / população x 100.000",
     "frp_ausente": "Detecções sem FRP", "frp_ausente_pct": "Percentual de detecções sem FRP",
 }
+
+
+# ---------------------------------------------------------------------------
+# Visões temporárias (alternativa ao catálogo, sem depender do registro de partições)
+# ---------------------------------------------------------------------------
+def registrar_views(spark: SparkSession, prefixo: str = "dw_", caminhos: dict | None = None) -> None:
+    """Registra cada tabela da Gold como visão temporária lida direto do Parquet (dw_fato_focos, ...).
+
+    spark.read.parquet sempre descobre as partições ano=AAAA; o catálogo em memória,
+    numa sessão nova, pode registrar a tabela particionada sem as partições (e ela
+    aparece vazia). As consultas usam sql_views() para trocar 'dw.' pelo prefixo.
+    """
+    for nome, caminho in {**TABELAS, **(caminhos or {})}.items():
+        spark.read.parquet(caminho).createOrReplaceTempView(f"{prefixo}{nome}")
+
+
+def sql_views(sql: str, prefixo: str = "dw_") -> str:
+    return sql.replace("dw.", prefixo)

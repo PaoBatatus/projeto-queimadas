@@ -1,0 +1,11 @@
+consulta,linhas_spark,linhas_supabase,linhas_mongodb,spark = supabase,spark = mongodb
+Q1,36,36,36,sim,sim
+Q2,10,10,10,sim,sim
+Q3,48,48,48,sim,sim
+Q4,6,6,6,sim,sim
+Q5,1,1,1,sim,sim
+Q6,15,15,15,sim,sim
+Q7,15,15,15,sim,sim
+Q8,20,20,20,sim,sim
+Q9,18,18,18,sim,sim
+Q10,27,27,27,sim,sim
