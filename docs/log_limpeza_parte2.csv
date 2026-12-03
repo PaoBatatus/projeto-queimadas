@@ -1,0 +1,12 @@
+problema,decisao,justificativa,linhas_antes,linhas_depois,linhas_afetadas
+Duplicatas exatas,Remover,Linhas idênticas nas 13 colunas (mesma regra da Parte 1).,51248156,51245747,2409
+-999 em numero_dias_sem_chuva,Converter em nulo,Código inválido documentado pelo INPE; linhas mantidas.,51245747,51245747,399679
+-999 em precipitacao,Converter em nulo,Código inválido documentado pelo INPE; linhas mantidas.,51245747,51245747,0
+-999 em risco_fogo,Converter em nulo,Código inválido documentado pelo INPE; linhas mantidas.,51245747,51245747,489531
+FRP ausente,"Manter nulo, sem imputação",Ausência estrutural: 11 de 18 satélites não medem FRP.,51245747,51245747,20578009
+Bioma ausente,Manter nulo,Sem informação suficiente para inferir o bioma.,51245747,51245747,150
+Tipos,data_pas -> timestamp; dias sem chuva -> inteiro,0 valores fracionários em dias sem chuva.,51245747,51245747,51245747
+Outliers de FRP (IQR),"Marcar em flag_outlier_frp, sem excluir","Limites por satélite; o IQR sinaliza extremos, mas não comprova erro.",51245747,51245747,2986523
+UF sem código e região,"Decodificar nome -> sigla, código IBGE e região",0 linhas sem correspondência ficaram com UF nula.,51245747,51245747,0
+"População ausente em 2010, 2022 e 2023",Censos 2010 e 2022; 2023 interpolado,A tabela 6579 não tem estimativa nesses anos.,432,432,81
+Linhagem,Adicionar _arquivo_origem e _data_ingestao,Rastreabilidade exigida na arquitetura medalhão.,51245747,51245747,51245747
