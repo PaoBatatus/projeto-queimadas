@@ -1,0 +1,7 @@
+pandas
+pyarrow
+requests
+duckdb
+matplotlib
+seaborn
+geopandas
