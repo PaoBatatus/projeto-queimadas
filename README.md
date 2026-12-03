@@ -3,7 +3,7 @@
 
 Análise das detecções de focos de fogo no Brasil entre 2018 e 2020, com dados do Programa Queimadas do INPE integrados às estimativas populacionais do IBGE.
 
-Projeto da disciplina de Big Data. Este repositório contém a **Parte 1** (coleta, análise exploratória, limpeza e visualização). A Parte 2 (Spark, Hadoop, data warehouse e painel) será acrescentada nas próximas etapas.
+Projeto da disciplina de Big Data. Este repositório contém a **Parte 1** (coleta, análise exploratória, limpeza e visualização) e a **Parte 2**, em andamento (HDFS, Spark, data warehouse, Supabase, MongoDB Atlas e painel Streamlit).
 
 ## Resumo
 
@@ -43,7 +43,13 @@ projeto-queimadas/
 ├── reports/
 │   └── relatorio_etapa1_big_data.pdf
 ├── src/
-│   └── coleta.py               download automatizado dos dados do INPE
+│   └── coleta.py               download automatizado dos dados do INPE (Parte 1)
+├── docker/                     configuração do cluster (Hadoop, Spark, Jupyter)
+├── hdfs/
+│   └── ingestao_bronze.py      ingestão 2010-2025 no HDFS (Parte 2)
+├── spark/  warehouse/  supabase/  mongodb/  app/  benchmarks/   (Parte 2, em construção)
+├── docker-compose.yml
+├── .env.example                modelo das credenciais (o .env real não é versionado)
 ├── requirements.txt
 └── README.md
 ```
@@ -119,6 +125,30 @@ Detalhes em `docs/log_limpeza.csv`.
 - Códigos -999 usados como valor inválido em três variáveis numéricas.
 - FRP ausente em cerca de 53,6% dos registros, dependendo do satélite.
 - 18 satélites com sensores diferentes, o que exigiu fixar o AQUA_M-T para comparações.
+
+## Parte 2: ambiente Hadoop + Spark (em andamento)
+
+O cluster roda localmente em Docker: HDFS com 1 NameNode e 2 DataNodes (replicação 2), YARN com 1 ResourceManager e 1 NodeManager, Spark 3.5.3 standalone com 1 master e 2 workers (2 núcleos e 2,5 GB cada) e um JupyterLab que atua como driver.
+
+| Componente | Versão | Interface |
+|---|---|---|
+| Hadoop (HDFS + YARN) | 3.3.6 (`apache/hadoop:3.3.6`) | http://localhost:9870 (HDFS), http://localhost:8088 (YARN) |
+| Spark | 3.5.3, Java 17, Python 3 | http://localhost:8080 (master), http://localhost:4040 (job ativo) |
+| JupyterLab | 4.2 | http://localhost:8888 |
+
+### Subir o ambiente (Windows)
+
+1. Instale o Docker Desktop com WSL 2 e copie `docker/wslconfig.exemplo` para `C:\Users\<usuario>\.wslconfig` (dá 12 GB ao WSL). Rode `wsl --shutdown` e abra o Docker Desktop.
+2. Na pasta do projeto: `docker compose up -d --build` (a primeira vez baixa as imagens e leva alguns minutos).
+3. Ingestão da Bronze (INPE 2010–2025 + IBGE): `docker compose exec jupyter python hdfs/ingestao_bronze.py`, ou o notebook `notebooks/01_ingestao.ipynb`.
+4. Blocos e replicação: `docker compose exec namenode hdfs fsck /datalake/bronze -files -blocks -locations`.
+5. Para parar sem perder os dados do HDFS: `docker compose stop` (e `docker compose start` para voltar). **Não use `docker compose down`**, que apaga os contêineres e os dados.
+
+| Camada | Caminho no HDFS |
+|---|---|
+| Bronze | `/datalake/bronze/queimadas/ano=AAAA/` (ZIPs originais), `/datalake/bronze/queimadas_csv/ano=AAAA/`, `/datalake/bronze/ibge/` |
+| Silver | `/datalake/silver/` (próxima etapa) |
+| Gold | `/datalake/gold/` (próxima etapa) |
 
 ## Relatório
 

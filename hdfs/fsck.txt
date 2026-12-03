@@ -1,0 +1,245 @@
+﻿FSCK started by hadoop (auth:SIMPLE) from /172.18.0.2 for path /datalake/bronze at Thu Dec 03 04:50:33 UTC 2026
+
+/datalake/bronze <dir>
+/datalake/bronze/ibge <dir>
+/datalake/bronze/ibge/malha <dir>
+/datalake/bronze/ibge/malha/BR_UF_2020.zip 13793582 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741891_1067. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741891_1067 len=13793582 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/ibge/populacao <dir>
+/datalake/bronze/ibge/populacao/sidra_6579_populacao_uf.json 162491 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741890_1066. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741890_1066 len=162491 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas <dir>
+/datalake/bronze/queimadas/ano=2010 <dir>
+/datalake/bronze/queimadas/ano=2010/focos_br_todos-sats_2010.zip 19081810 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741826_1002. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741826_1002 len=19081810 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas/ano=2011 <dir>
+/datalake/bronze/queimadas/ano=2011/focos_br_todos-sats_2011.zip 9349176 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741828_1004. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741828_1004 len=9349176 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas/ano=2012 <dir>
+/datalake/bronze/queimadas/ano=2012/focos_br_todos-sats_2012.zip 49838810 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741830_1006. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741830_1006 len=49838810 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas/ano=2013 <dir>
+/datalake/bronze/queimadas/ano=2013/focos_br_todos-sats_2013.zip 24921009 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741833_1009. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741833_1009 len=24921009 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas/ano=2014 <dir>
+/datalake/bronze/queimadas/ano=2014/focos_br_todos-sats_2014.zip 38283754 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741835_1011. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741835_1011 len=38283754 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas/ano=2015 <dir>
+/datalake/bronze/queimadas/ano=2015/focos_br_todos-sats_2015.zip 56967729 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741838_1014. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741838_1014 len=56967729 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas/ano=2016 <dir>
+/datalake/bronze/queimadas/ano=2016/focos_br_todos-sats_2016.zip 43265536 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741842_1018. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741842_1018 len=43265536 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas/ano=2017 <dir>
+/datalake/bronze/queimadas/ano=2017/focos_br_todos-sats_2017.zip 49861059 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741845_1021. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741845_1021 len=49861059 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas/ano=2018 <dir>
+/datalake/bronze/queimadas/ano=2018/focos_br_todos-sats_2018.zip 28815877 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741849_1025. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741849_1025 len=28815877 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas/ano=2019 <dir>
+/datalake/bronze/queimadas/ano=2019/focos_br_todos-sats_2019.zip 65814921 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741852_1028. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741852_1028 len=65814921 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas/ano=2020 <dir>
+/datalake/bronze/queimadas/ano=2020/focos_br_todos-sats_2020.zip 80803782 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741857_1033. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741857_1033 len=80803782 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas/ano=2021 <dir>
+/datalake/bronze/queimadas/ano=2021/focos_br_todos-sats_2021.zip 68934895 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741863_1039. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741863_1039 len=68934895 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas/ano=2022 <dir>
+/datalake/bronze/queimadas/ano=2022/focos_br_todos-sats_2022.zip 72703007 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741868_1044. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741868_1044 len=72703007 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas/ano=2023 <dir>
+/datalake/bronze/queimadas/ano=2023/focos_br_todos-sats_2023.zip 70978124 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741873_1049. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741873_1049 len=70978124 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas/ano=2024 <dir>
+/datalake/bronze/queimadas/ano=2024/focos_br_todos-sats_2024.zip 117030540 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741878_1054. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741878_1054 len=117030540 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas/ano=2025 <dir>
+/datalake/bronze/queimadas/ano=2025/focos_br_todos-sats_2025.zip 64935356 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741886_1062. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741886_1062 len=64935356 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas_csv <dir>
+/datalake/bronze/queimadas_csv/ano=2010 <dir>
+/datalake/bronze/queimadas_csv/ano=2010/focos_2010.csv 111205064 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741827_1003. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741827_1003 len=111205064 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2011 <dir>
+/datalake/bronze/queimadas_csv/ano=2011/focos_2011.csv 51787057 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741829_1005. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741829_1005 len=51787057 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2012 <dir>
+/datalake/bronze/queimadas_csv/ano=2012/focos_2012.csv 251199703 bytes, replicated: replication=3, 2 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741831_1007. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741832_1008. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741831_1007 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741832_1008 len=116981975 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2013 <dir>
+/datalake/bronze/queimadas_csv/ano=2013/focos_2013.csv 128046286 bytes, replicated: replication=3, 1 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741834_1010. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741834_1010 len=128046286 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2014 <dir>
+/datalake/bronze/queimadas_csv/ano=2014/focos_2014.csv 195880810 bytes, replicated: replication=3, 2 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741836_1012. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741837_1013. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741836_1012 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741837_1013 len=61663082 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2015 <dir>
+/datalake/bronze/queimadas_csv/ano=2015/focos_2015.csv 278111196 bytes, replicated: replication=3, 3 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741839_1015. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741840_1016. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741841_1017. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741839_1015 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741840_1016 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+2. BP-1854788061-172.18.0.2-1796272528179:blk_1073741841_1017 len=9675740 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2016 <dir>
+/datalake/bronze/queimadas_csv/ano=2016/focos_2016.csv 209934939 bytes, replicated: replication=3, 2 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741843_1019. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741844_1020. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741843_1019 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741844_1020 len=75717211 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2017 <dir>
+/datalake/bronze/queimadas_csv/ano=2017/focos_2017.csv 301264538 bytes, replicated: replication=3, 3 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741846_1022. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741847_1023. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741848_1024. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741846_1022 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741847_1023 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+2. BP-1854788061-172.18.0.2-1796272528179:blk_1073741848_1024 len=32829082 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2018 <dir>
+/datalake/bronze/queimadas_csv/ano=2018/focos_2018.csv 204758254 bytes, replicated: replication=3, 2 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741850_1026. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741851_1027. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741850_1026 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741851_1027 len=70540526 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2019 <dir>
+/datalake/bronze/queimadas_csv/ano=2019/focos_2019.csv 455668392 bytes, replicated: replication=3, 4 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741853_1029. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741854_1030. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741855_1031. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741856_1032. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741853_1029 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741854_1030 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+2. BP-1854788061-172.18.0.2-1796272528179:blk_1073741855_1031 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+3. BP-1854788061-172.18.0.2-1796272528179:blk_1073741856_1032 len=53015208 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2020 <dir>
+/datalake/bronze/queimadas_csv/ano=2020/focos_2020.csv 583991075 bytes, replicated: replication=3, 5 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741858_1034. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741859_1035. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741860_1036. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741861_1037. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741862_1038. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741858_1034 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741859_1035 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+2. BP-1854788061-172.18.0.2-1796272528179:blk_1073741860_1036 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+3. BP-1854788061-172.18.0.2-1796272528179:blk_1073741861_1037 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+4. BP-1854788061-172.18.0.2-1796272528179:blk_1073741862_1038 len=47120163 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2021 <dir>
+/datalake/bronze/queimadas_csv/ano=2021/focos_2021.csv 497936448 bytes, replicated: replication=3, 4 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741864_1040. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741865_1041. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741866_1042. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741867_1043. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741864_1040 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741865_1041 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+2. BP-1854788061-172.18.0.2-1796272528179:blk_1073741866_1042 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+3. BP-1854788061-172.18.0.2-1796272528179:blk_1073741867_1043 len=95283264 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2022 <dir>
+/datalake/bronze/queimadas_csv/ano=2022/focos_2022.csv 517954313 bytes, replicated: replication=3, 4 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741869_1045. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741870_1046. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741871_1047. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741872_1048. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741869_1045 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741870_1046 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+2. BP-1854788061-172.18.0.2-1796272528179:blk_1073741871_1047 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+3. BP-1854788061-172.18.0.2-1796272528179:blk_1073741872_1048 len=115301129 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2023 <dir>
+/datalake/bronze/queimadas_csv/ano=2023/focos_2023.csv 515106560 bytes, replicated: replication=3, 4 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741874_1050. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741875_1051. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741876_1052. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741877_1053. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741874_1050 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741875_1051 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+2. BP-1854788061-172.18.0.2-1796272528179:blk_1073741876_1052 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+3. BP-1854788061-172.18.0.2-1796272528179:blk_1073741877_1053 len=112453376 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2024 <dir>
+/datalake/bronze/queimadas_csv/ano=2024/focos_2024.csv 904522776 bytes, replicated: replication=3, 7 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741879_1055. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741880_1056. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741881_1057. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741882_1058. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741883_1059. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741884_1060. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741885_1061. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741879_1055 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741880_1056 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+2. BP-1854788061-172.18.0.2-1796272528179:blk_1073741881_1057 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+3. BP-1854788061-172.18.0.2-1796272528179:blk_1073741882_1058 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+4. BP-1854788061-172.18.0.2-1796272528179:blk_1073741883_1059 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+5. BP-1854788061-172.18.0.2-1796272528179:blk_1073741884_1060 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+6. BP-1854788061-172.18.0.2-1796272528179:blk_1073741885_1061 len=99216408 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+
+/datalake/bronze/queimadas_csv/ano=2025 <dir>
+/datalake/bronze/queimadas_csv/ano=2025/focos_2025.csv 381848411 bytes, replicated: replication=3, 3 block(s):  Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741887_1063. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741888_1064. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+ Under replicated BP-1854788061-172.18.0.2-1796272528179:blk_1073741889_1065. Target Replicas is 3 but found 2 live replica(s), 0 decommissioned replica(s), 0 decommissioning replica(s).
+0. BP-1854788061-172.18.0.2-1796272528179:blk_1073741887_1063 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+1. BP-1854788061-172.18.0.2-1796272528179:blk_1073741888_1064 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK], DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK]]
+2. BP-1854788061-172.18.0.2-1796272528179:blk_1073741889_1065 len=113412955 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.7:9866,DS-20c40701-23ea-4cf6-8a59-872298793cd5,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-08663758-c437-4164-9658-7b3a14cf334d,DISK]]
+
+
+Status: HEALTHY
+ Number of data-nodes:	2
+ Number of racks:		1
+ Total dirs:			38
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	6464757280 B
+ Total files:	34
+ Total blocks (validated):	66 (avg. block size 97950867 B)
+ Minimally replicated blocks:	66 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	66 (100.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	2
+ Average block replication:	2.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		66 (33.333332 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Thu Dec 03 04:50:33 UTC 2026 in 22 milliseconds
+
+
+The filesystem under path '/datalake/bronze' is HEALTHY

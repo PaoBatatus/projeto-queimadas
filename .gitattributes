@@ -1,0 +1,8 @@
+# Arquivos lidos dentro dos contêineres Linux precisam de fim de linha LF
+*.env           text eol=lf
+*.conf          text eol=lf
+*.yml           text eol=lf
+*.py            text eol=lf
+*.sh            text eol=lf
+Dockerfile      text eol=lf
+requirements*.txt text eol=lf

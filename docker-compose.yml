@@ -1,0 +1,129 @@
+# Cluster local do Projeto Queimadas - Parte 2
+# HDFS (1 NameNode + 2 DataNodes), YARN (ResourceManager + NodeManager),
+# Spark standalone (1 master + 2 workers) e JupyterLab como driver.
+#
+# Subir:   docker compose up -d --build
+# Parar:   docker compose stop      (mantém os dados do HDFS)
+# Voltar:  docker compose start
+# ATENÇÃO: "docker compose down" apaga os contêineres e, com eles, os dados do HDFS.
+
+x-hadoop: &hadoop
+  image: apache/hadoop:3.3.6
+  env_file: ./docker/hadoop.env
+  environment:
+    HADOOP_HEAPSIZE_MAX: 512m
+  networks: [cluster]
+
+x-spark: &spark
+  build: ./docker/spark
+  image: queimadas-spark:3.5.3
+  networks: [cluster]
+
+services:
+  namenode:
+    <<: *hadoop
+    hostname: namenode
+    container_name: namenode
+    command: ["hdfs", "namenode"]
+    environment:
+      HADOOP_HEAPSIZE_MAX: 768m
+      ENSURE_NAMENODE_DIR: /tmp/hadoop-root/dfs/name
+    ports:
+      - "9870:9870"   # interface web do HDFS
+    mem_limit: 1g
+
+  datanode1:
+    <<: *hadoop
+    hostname: datanode1
+    container_name: datanode1
+    command: ["hdfs", "datanode"]
+    depends_on: [namenode]
+    mem_limit: 768m
+
+  datanode2:
+    <<: *hadoop
+    hostname: datanode2
+    container_name: datanode2
+    command: ["hdfs", "datanode"]
+    depends_on: [namenode]
+    mem_limit: 768m
+
+  resourcemanager:
+    <<: *hadoop
+    hostname: resourcemanager
+    container_name: resourcemanager
+    command: ["yarn", "resourcemanager"]
+    ports:
+      - "8088:8088"   # interface web do YARN
+    mem_limit: 768m
+
+  nodemanager:
+    <<: *hadoop
+    hostname: nodemanager
+    container_name: nodemanager
+    command: ["yarn", "nodemanager"]
+    depends_on: [resourcemanager]
+    mem_limit: 768m
+
+  spark-master:
+    <<: *spark
+    hostname: spark-master
+    container_name: spark-master
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master",
+              "--host", "spark-master", "--port", "7077", "--webui-port", "8080"]
+    ports:
+      - "8080:8080"   # interface web do Spark master
+    mem_limit: 768m
+
+  spark-worker1:
+    <<: *spark
+    hostname: spark-worker1
+    container_name: spark-worker1
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker",
+              "spark://spark-master:7077"]
+    environment:
+      SPARK_WORKER_CORES: "2"
+      SPARK_WORKER_MEMORY: 2560m
+    volumes:
+      - ./:/workspace
+      - spark-events:/opt/spark/events
+    depends_on: [spark-master]
+    mem_limit: 3g
+
+  spark-worker2:
+    <<: *spark
+    hostname: spark-worker2
+    container_name: spark-worker2
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker",
+              "spark://spark-master:7077"]
+    environment:
+      SPARK_WORKER_CORES: "2"
+      SPARK_WORKER_MEMORY: 2560m
+    volumes:
+      - ./:/workspace
+      - spark-events:/opt/spark/events
+    depends_on: [spark-master]
+    mem_limit: 3g
+
+  jupyter:
+    <<: *spark
+    hostname: jupyter
+    container_name: jupyter
+    command: ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser",
+              "--allow-root", "--ServerApp.token=", "--ServerApp.root_dir=/workspace"]
+    working_dir: /workspace
+    ports:
+      - "8888:8888"   # JupyterLab
+      - "4040:4040"   # Spark UI do job em execução
+    volumes:
+      - ./:/workspace
+      - spark-events:/opt/spark/events
+    depends_on: [spark-master, namenode]
+    mem_limit: 3g
+
+volumes:
+  spark-events:
+
+networks:
+  cluster:
+    name: queimadas-cluster

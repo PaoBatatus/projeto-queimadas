@@ -1,6 +1,21 @@
+# Dados (recriados pelos scripts)
 data/bronze/*
 data/silver/*
 data/gold/*
 !data/bronze/.gitkeep
 !data/silver/.gitkeep
 !data/gold/.gitkeep
+*.zip
+*.parquet
+*.part
+
+# Credenciais - nunca versionar
+.env
+.streamlit/secrets.toml
+
+# Python e Jupyter
+__pycache__/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log

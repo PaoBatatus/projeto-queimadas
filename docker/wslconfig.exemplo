@@ -1,0 +1,7 @@
+# Copie este arquivo para C:\Users\<seu-usuario>\.wslconfig (sem extensão)
+# e rode "wsl --shutdown" no PowerShell antes de abrir o Docker Desktop de novo.
+# Por padrão o WSL 2 usa só metade da RAM (8 GB num PC de 16 GB), o que não basta
+# para o cluster. Com 12 GB sobram 4 GB para o Windows.
+[wsl2]
+memory=12GB
+swap=4GB

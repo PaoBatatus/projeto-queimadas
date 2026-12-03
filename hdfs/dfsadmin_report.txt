@@ -1,0 +1,62 @@
+﻿Configured Capacity: 2162202353664 (1.97 TB)
+Present Capacity: 2037278040064 (1.85 TB)
+DFS Remaining: 2037277990912 (1.85 TB)
+DFS Used: 49152 (48 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (2):
+
+Name: 172.18.0.6:9866 (datanode2.queimadas-cluster)
+Hostname: datanode2
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 7469801472 (6.96 GB)
+DFS Remaining: 1018638995456 (948.68 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 94.22%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Thu Dec 03 04:37:40 UTC 2026
+Last Block Report: Thu Dec 03 04:35:34 UTC 2026
+Num of Blocks: 0
+
+
+Name: 172.18.0.7:9866 (datanode1.queimadas-cluster)
+Hostname: datanode1
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 7469801472 (6.96 GB)
+DFS Remaining: 1018638995456 (948.68 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 94.22%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Thu Dec 03 04:37:40 UTC 2026
+Last Block Report: Thu Dec 03 04:35:34 UTC 2026
+Num of Blocks: 0
+
+
