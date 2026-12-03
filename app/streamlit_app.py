@@ -205,7 +205,7 @@ try:
             fig = px.area(s, x="periodo", y="deteccoes", labels={"periodo": "", "deteccoes": "Detecções por mês"},
                           color_discrete_sequence=[COR])
             fig.update_layout(margin=dict(l=0, r=0, t=10, b=0), height=320)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
             legenda(fonte, t_s)
 
     with aba_analises:
@@ -219,7 +219,7 @@ try:
                                     hover_name="uf_nome", labels={"focos_por_100_mil": "por 100 mil hab."})
                 fig.update_geos(fitbounds="locations", visible=False)
                 fig.update_layout(margin=dict(l=0, r=0, t=0, b=0), height=460)
-                st.plotly_chart(fig, use_container_width=True)
+                st.plotly_chart(fig, width="stretch")
             legenda(fonte, t_tx)
             st.caption("Taxa = detecções do AQUA_M-T ÷ população estimada (IBGE) × 100.000. O filtro de bioma não se aplica aqui.")
         with col_rank:
@@ -228,7 +228,7 @@ try:
                 fig = px.bar(u.head(15).iloc[::-1], x="deteccoes", y="uf_sigla", orientation="h",
                              labels={"deteccoes": "Detecções", "uf_sigla": ""}, color_discrete_sequence=[COR])
                 fig.update_layout(margin=dict(l=0, r=0, t=10, b=0), height=460)
-                st.plotly_chart(fig, use_container_width=True)
+                st.plotly_chart(fig, width="stretch")
             legenda(fonte, t_u)
 
         st.subheader("Sazonalidade: detecções por mês em cada ano")
@@ -237,11 +237,17 @@ try:
             fig = px.imshow(piv, labels=dict(x="Mês", y="Ano", color="Detecções"), x=MESES,
                             y=[str(a) for a in piv.index], color_continuous_scale="YlOrRd", aspect="auto")
             fig.update_layout(margin=dict(l=0, r=0, t=10, b=0), height=280)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
             legenda(fonte, t_s)
 
 except Exception as erro:
+    import re, sys, traceback
+    detalhe = re.sub(r"://[^@\s]+@", "://***@", str(erro))[:400]     # nunca mostra usuário:senha
+    print(f"ERRO ao consultar {fonte}: {type(erro).__name__}: {detalhe}", file=sys.stderr)
+    traceback.print_exc()
     st.error(f"Não foi possível consultar {fonte}: {type(erro).__name__}. Tente a outra fonte ou recarregue a página.")
+    with st.expander("Detalhe técnico do erro"):
+        st.code(detalhe or "(sem mensagem)")
     st.stop()
 
 with aba_desempenho:
@@ -261,7 +267,7 @@ with aba_desempenho:
             fig = px.bar(g.sort_values("ordem"), x="consulta", y="tempo_s", color="tecnologia", barmode="group",
                          labels={"tempo_s": "Mediana (s)", "consulta": "Consulta", "tecnologia": ""},
                          title="As 10 consultas no mesmo recorte: Spark SQL × Supabase × MongoDB")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
             st.caption("Supabase e MongoDB incluem a latência de rede até a nuvem; o Spark roda no cluster local.")
 
         e10 = b[b["experimento"] == "E10"]
@@ -270,7 +276,7 @@ with aba_desempenho:
             fig = px.bar(g, x="tecnologia", y="tempo_s", color="formato", barmode="group",
                          labels={"tempo_s": "Soma das medianas das 10 consultas (s)", "tecnologia": "", "formato": ""},
                          title="Efeito dos índices")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
         e1 = b[b["experimento"] == "E1"]
         if len(e1):
@@ -278,7 +284,7 @@ with aba_desempenho:
             fig = px.line(g, x="fracao_dados", y="tempo_s", color="tecnologia", markers=True, log_y=True,
                           labels={"fracao_dados": "Fração dos 51 milhões de linhas", "tempo_s": "Mediana (s, log)", "tecnologia": ""},
                           title="pandas × PySpark conforme o volume")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
         with st.expander("Tabela completa"):
             st.dataframe(b.groupby(["experimento", "tecnologia", "formato", "consulta"], dropna=False)["tempo_s"]
