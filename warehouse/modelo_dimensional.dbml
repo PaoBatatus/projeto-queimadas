@@ -1,0 +1,59 @@
+// Modelo dimensional da Gold - Projeto Queimadas (Parte 2)
+// Cole este texto em https://dbdiagram.io/d e exporte como PNG (Export > PNG)
+// para warehouse/modelo_dimensional.png.
+// Granularidade da fato: uma detecção de foco por um satélite em uma passagem.
+
+Table fato_focos {
+  sk_tempo int [ref: > dim_tempo.sk_tempo, note: 'FK']
+  sk_local int [ref: > dim_local.sk_local, note: 'FK']
+  sk_satelite int [ref: > dim_satelite.sk_satelite, note: 'FK']
+  sk_bioma int [ref: > dim_bioma.sk_bioma, note: 'FK']
+  hora smallint
+  latitude double
+  longitude double
+  qtd_focos tinyint [note: 'aditiva (sempre 1)']
+  frp double [note: 'não aditiva (MW)']
+  risco_fogo double [note: 'não aditiva']
+  precipitacao double [note: 'não aditiva']
+  numero_dias_sem_chuva int [note: 'não aditiva']
+  flag_outlier_frp boolean
+  ano smallint [note: 'partição']
+  Note: '51,2 milhões de linhas; Parquet particionado por ano em /datalake/gold/fato_focos'
+}
+
+Table dim_tempo {
+  sk_tempo int [pk]
+  data date
+  ano smallint
+  trimestre smallint
+  mes smallint
+  nome_mes varchar
+  dia smallint
+  dia_semana smallint
+  nome_dia_semana varchar
+  periodo_seco boolean
+}
+
+Table dim_local {
+  sk_local int [pk]
+  municipio varchar
+  uf_sigla char(2)
+  uf_nome varchar
+  codigo_uf char(2)
+  regiao varchar
+}
+
+Table dim_satelite {
+  sk_satelite int [pk]
+  satelite varchar
+  sensor varchar
+  orbita varchar
+  satelite_referencia boolean
+  tem_frp boolean
+  frp_disponivel_pct double
+}
+
+Table dim_bioma {
+  sk_bioma int [pk]
+  bioma varchar
+}
