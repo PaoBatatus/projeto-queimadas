@@ -1,11 +1,14 @@
 experimento,tecnologia,formato,fracao_dados,executores,consulta,execucoes,mediana,desvio
 E1,pandas,parquet_local,0.1,1,,5,0.482,0.038
+E1,pandas,parquet_local,0.25,1,,5,1.05,0.048
 E1,pandas,parquet_local,0.5,1,,5,2.739,0.396
 E1,pandas,parquet_local,1.0,1,,5,4.928,0.285
 E1,pyspark_cluster,parquet_local,0.1,2,,5,0.927,0.066
+E1,pyspark_cluster,parquet_local,0.25,2,,5,0.949,0.112
 E1,pyspark_cluster,parquet_local,0.5,2,,5,1.27,0.054
 E1,pyspark_cluster,parquet_local,1.0,2,,5,1.916,0.172
 E1,pyspark_local,parquet_local,0.1,local[4],,5,5.273,0.221
+E1,pyspark_local,parquet_local,0.25,local[4],,5,5.731,0.724
 E1,pyspark_local,parquet_local,0.5,local[4],,5,6.24,0.811
 E1,pyspark_local,parquet_local,1.0,local[4],,5,6.483,0.157
 E10,mongodb,com_indice,,,Q1,5,0.89,0.186
